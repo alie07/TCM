@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="MessageHandler\WinAPI.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="TCMProberDriver">
+      <HintPath>..\..\SysLib\TCMProberDriver\TCMProberDriver\bin\Debug\TCMProberDriver.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

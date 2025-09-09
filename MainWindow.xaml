@@ -1,0 +1,19 @@
+﻿<Window x:Class="TestCellManager.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TestCellManager"
+        mc:Ignorable="d" Closing="Window_Closing"
+        Title="MainWindow" Height="535" Width="1265">
+    <Grid>
+        <Button Content="Start Service" HorizontalAlignment="Left" Margin="35,64,0,0" VerticalAlignment="Top" Width="190" Click="btnStartSvc_Click"/>
+        <Button Content="Initialize" HorizontalAlignment="Left" Margin="35,24,0,0" VerticalAlignment="Top" Width="190" Click="btnInitialize_Click"/>
+        <Button Content="Stop Service" HorizontalAlignment="Left" Margin="35,104,0,0" VerticalAlignment="Top" Width="190" Click="btnStopSvc_Click"/>
+        <Button Content="Show Dialogs" HorizontalAlignment="Left" Margin="35,304,0,0" VerticalAlignment="Top" Width="190" Click="btnSHowDiag_Click"/>
+        <StackPanel Margin="250,24,525,100" x:Name="pnl"/>
+        <Button Content="Lot Set" HorizontalAlignment="Left" Margin="35,182,0,0" VerticalAlignment="Top" Width="190" Click="btnLotSet_Click"/>
+        <StackPanel Margin="765,24,10,100" x:Name="pnlProber"/>
+
+    </Grid>
+</Window>
